@@ -24,6 +24,7 @@ gm3d_cg, 一位身穿红色长裙的少女, 3D国漫写实画风, 精致面部, 
 
 | 步数版本 | 文件名 |
 | --- | --- |
+| step1000 | `MiniMaxH3Image_LoRA_step_1000.safetensors` |
 | step2000 | `MiniMaxH3Image_LoRA_step_2000.safetensors` |
 | step3000 | `MiniMaxH3Image_LoRA_step_3000.safetensors` |
 | step4000 | `MiniMaxH3Image_LoRA_step_4000.safetensors` |
@@ -31,7 +32,7 @@ gm3d_cg, 一位身穿红色长裙的少女, 3D国漫写实画风, 精致面部, 
 
 ## 步数版本说明
 
-提供 step2000 / step3000 / step4000 / step5000 四个步数版本。一般来说，训练步数越高，画风越强；步数过高（5000 步以上）容易过拟合。请结合下方效果对比图，按自己的画面需求选择版本。
+提供 step1000 / step2000 / step3000 / step4000 / step5000 五个步数版本。一般来说，训练步数越高，画风越强；步数过高（5000 步以上）容易过拟合。请结合下方效果对比图，按自己的画面需求选择版本。
 
 ## 效果对比
 
